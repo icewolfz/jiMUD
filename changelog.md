@@ -9,12 +9,13 @@
 - **Fixed:**
   - Recoded clipboard api to work with electron 44+
 - **Changed:**
-  - Update electron 43.2.0 to 44.7.0
+  - Update electron 43.2.0 to 44.9.0
   - Update better-sqlite3 13.0.2 to 13.0.3
-  - Update markdown-it 15.0.0 to 15.0.2
+  - Update markdown-it 15.0.0 to 15.0.3
   - Update moment 2.30.1 to 2.31.0
   - Update fs-extra 11.4.0 to 11.4.1
   - Update monaco-editor 0.56.0 to 0.57.0
+  - Update chokidar 5.0.0 to 6.0.0
 
 ## 1.8.0 2026-07-31
 
