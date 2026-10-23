@@ -1474,7 +1474,7 @@
             //not created so just add it
             if (rows.length === 0)
                 _charactersDataGrid.addRow(character);
-            else if (_charactersDataGrid.selectedCount !== 0 && character.ID === _charactersDataGrid.selected[0].data.ID) {
+            else if (_charactersDataGrid.selectedCount !== 0 && _charactersDataGrid.selected[0] && _charactersDataGrid.selected[0].data && character.ID === _charactersDataGrid.selected[0].data.ID) {
                 if (changed > 0) {
                     dialog.showMessageBox({
                         type: 'warning',

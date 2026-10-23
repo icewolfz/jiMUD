@@ -8,6 +8,7 @@
   - Command input now hides text when echo off is enabled making it more secure to enter passwords or hidden text
 - **Fixed:**
   - Recoded clipboard api to work with electron 44+
+  - Character Manager: Add some data checks when updating
 - **Changed:**
   - Update electron 43.2.0 to 44.9.0
   - Update better-sqlite3 13.0.2 to 13.0.3
