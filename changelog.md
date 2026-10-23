@@ -10,7 +10,7 @@
   - Recoded clipboard api to work with electron 44+
   - Character Manager: Add some data checks when updating
 - **Changed:**
-  - Update electron 43.2.0 to 44.9.0
+  - Update electron 43.2.0 to 45.0.0
   - Update better-sqlite3 13.0.2 to 13.0.3
   - Update markdown-it 15.0.0 to 15.0.3
   - Update moment 2.30.1 to 2.31.0
